@@ -1,0 +1,8 @@
+{
+  "name": "Radar Hacker",
+  "description": "An elite ethical hacking and forensic investigation platform powered by Gemini. Features OSINT simulation, network visualization, and advanced cybersecurity reasoning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
